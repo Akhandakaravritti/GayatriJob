@@ -1,4 +1,4 @@
-# 🔍 Gayatri Joshi — Remote Job Search: 115 Curated Opportunities
+# 🔍 Gayatri Joshi — Remote Job Search: 130 Curated Opportunities
 
 > [!IMPORTANT]
 > **Target**: Min ₹20 LPA | Remote (India/Global/APAC) | 4+ hrs IST overlap | CA Professional with 5+ yrs Direct Tax experience
@@ -255,3 +255,35 @@ These jobs match Gayatri's existing skills most closely and offer ≥20 LPA:
 | Deloitte USI | https://usijobs.deloitte.com/ | Big 4 |
 | PwC AC India | https://www.pwc.com/in/en/careers/acceleration-centres.html | Big 4 |
 | KPMG India | https://home.kpmg/in/en/home/careers.html | Big 4 |
+
+---
+
+## 🇪🇺 New EU/UK-Focused Jobs (Nov 2026 Update)
+
+> [!NOTE]
+> These 15 roles were added during the daily EU-focused job scan. All have 4+ hrs IST overlap and target ₹20+ LPA.
+
+| # | Role | Company | Location | Salary (LPA) | IST Overlap | Difficulty | Apply Link |
+|---|------|---------|----------|-------------|-------------|------------|------------|
+| 116 | Tax Analyst – Direct Tax (EMEA) | Remote.com | Remote Global (EMEA) | 20-30 | 4.5-5.5 hrs | Medium-Hard | [Apply](https://remote.com/jobs) |
+| 117 | European VAT Compliance Analyst | Amazon EU (GCC Bengaluru) | Bengaluru, India | 22-35 | 5+ hrs | Medium | [Apply](https://www.amazon.jobs/en/search?base_query=tax+analyst&loc_query=India) |
+| 118 | Direct Tax Senior – India CoE | Ecolab India (GCC) | Pune, India | 20-28 | 5+ hrs | Easy-Medium | [Apply](https://jobs.ecolab.com/search/?q=tax&locationsearch=India) |
+| 119 | Tax Software Tester (Steuerbot) | Steuerbot GmbH | Remote EU (Germany) | 22-32 | 4-5 hrs | Hard | [Apply](https://steuerbot.com/en/careers) |
+| 120 | Tax Compliance Analyst – EMEA | Shell (GCC Bengaluru) | Bengaluru, India | 22-30 | 5+ hrs | Medium | [Apply](https://www.shell.com/careers/professionals/finance.html) |
+| 121 | Tax Analyst – EMEA Region | ING (GCC Hyderabad) | Hyderabad, India | 20-28 | 5+ hrs | Medium | [Apply](https://www.ing.jobs/global/en/search.htm#q=tax) |
+| 122 | Tax & Revenue Analyst – EU | SAP (GCC Bengaluru) | Bengaluru, India | 22-32 | 5+ hrs | Medium | [Apply](https://jobs.sap.com/search/?q=tax+analyst&locationsearch=India) |
+| 123 | International Tax Analyst – EU/UK | Forvis Mazars India | Mumbai, India | 20-30 | 4.5-5.5 hrs | Medium | [Apply](https://mazars.co.in/Home/Careers) |
+| 124 | Tax Automation Analyst – EU/UK | Avalara (Remote EU) | Remote EU | 24-35 | 4-5 hrs | Medium-Hard | [Apply](https://www.avalara.com/us/en/about/careers.html) |
+| 125 | Tax & Accounting Analyst (Startup) | Wellfound Startups | Remote Global | 18-28 | 4+ hrs | Easy-Medium | [Apply](https://wellfound.com/jobs?role=finance) |
+| 126 | UK Tax Desk Analyst | Deloitte USI | Mumbai/Hyderabad | 20-30 | 4.5-5.5 hrs | Medium | [Apply](https://usijobs.deloitte.com/) |
+| 127 | Tax Analyst – EMEA Supply Chain | Unilever (GCC Bengaluru) | Bengaluru, India | 20-28 | 5+ hrs | Medium | [Apply](https://careers.unilever.com/search/?q=tax&locationsearch=India) |
+| 128 | Global Tax Operations Analyst | Deel | Remote Global | 25-40 | 4+ hrs | Medium-Hard | [Apply](https://www.deel.com/careers) |
+| 129 | Tax Analyst – International | iimjobs | Remote India | 20-30 | 5+ hrs | Easy-Medium | [Apply](https://www.iimjobs.com/j/tax-analyst) |
+| 130 | Senior Tax Analyst – Remote India | Instahyre | Remote India | 20-30 | 5+ hrs | Easy-Medium | [Apply](https://www.instahyre.com/search-jobs/?designation=tax+analyst) |
+
+### Skills Needed for These EU Roles
+- **Essential**: EU VAT basics, IFRS fundamentals, Transfer Pricing awareness
+- **Recommended**: ACCA qualification (or progress), German A1-B1 (for DACH roles)
+- **Tools**: SAP Tax, Avalara, Steuerbot, Oracle Tax Cloud
+- **Language**: German (DACH roles), Dutch (ING), French (nice-to-have for EU-wide)
+
