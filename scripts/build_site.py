@@ -25,6 +25,8 @@ MD_FILES = {
     "profile": ROOT / "Gayatri_CV_Profile_Summary.md",
     "skills": ROOT / "Skills_Gap_Analysis.md",
     "master_list": ROOT / "Remote_Jobs_Master_List.md",
+    "freelance": ROOT / "Freelance_Opportunities_Tracker.md",
+    "eu_certs": ROOT / "EU_Certifications_Tracker.md",
 }
 
 ASSET_FILES = [
@@ -178,6 +180,7 @@ def load_data() -> dict[str, Any]:
     jobs = read_sheet_records(wb, "Master Job List")
     categories = read_sheet_records(wb, "Category Summary")
     certifications = read_sheet_records(wb, "Certification Tracker")
+    freelance = read_sheet_records(wb, "Freelance Opportunities")
     timezones = read_sheet_records(wb, "Time Zone Guide")
 
     md_html = {}
@@ -192,6 +195,7 @@ def load_data() -> dict[str, Any]:
         "jobs": jobs,
         "categories": categories,
         "certifications": certifications,
+        "freelance": freelance,
         "timezones": timezones,
         "md_html": md_html,
     }
@@ -407,6 +411,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     <nav class="tabs" role="tablist">
       <button class="tab-btn active" data-tab="jobs">💼 Jobs Explorer</button>
+      <button class="tab-btn" data-tab="freelance">🚀 Freelance & Software</button>
+      <button class="tab-btn" data-tab="eucerts">🇪🇺 EU Certs & AML</button>
       <button class="tab-btn" data-tab="categories">📊 Categories & Salary</button>
       <button class="tab-btn" data-tab="skills">🎓 Skills & Certifications</button>
       <button class="tab-btn" data-tab="profile">👤 CV & Profile</button>
@@ -488,6 +494,24 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         <h2>IST Time Zone Overlap Guide (Min 4 Hours Required)</h2>
         <div class="table-wrap" id="tzTableWrap"></div>
       </div>
+    </section>
+
+    <!-- Tab: Freelance & Software -->
+    <section class="tab-panel" id="tab-freelance">
+      <div class="card">
+        <h2>Freelance Platforms, Software Partners & QA Opportunities</h2>
+        <div class="table-wrap" id="freelanceTableWrap"></div>
+      </div>
+      <div class="card md-body" id="freelanceMd"></div>
+    </section>
+
+    <!-- Tab: EU Certs & AML -->
+    <section class="tab-panel" id="tab-eucerts">
+      <div class="card">
+        <h2>EU, AML & Accounting Certifications (Cost, Duration & Links)</h2>
+        <div class="table-wrap" id="euCertTableWrap"></div>
+      </div>
+      <div class="card md-body" id="euCertsMd"></div>
     </section>
 
     <!-- Tab 6: Master List MD -->
@@ -661,11 +685,20 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       a.click();
     });
 
+    function formatCellValue(v) {
+      const s = String(v ?? "");
+      if (/^https?:\/\/\S+$/i.test(s.trim())) {
+        const u = escapeHtml(s.trim());
+        return `<a class="btn" style="padding:4px 9px;font-size:0.78rem;" href="${u}" target="_blank" rel="noopener noreferrer">Open ↗</a>`;
+      }
+      return escapeHtml(s);
+    }
+
     function buildGenericTable(records) {
       if (!records.length) return "<p>No records found.</p>";
       const cols = Object.keys(records[0]);
       return `<table><thead><tr>${cols.map(c => `<th>${escapeHtml(c)}</th>`).join("")}</tr></thead><tbody>` +
-        records.map(r => `<tr>${cols.map(c => `<td>${escapeHtml(r[c])}</td>`).join("")}</tr>`).join("") +
+        records.map(r => `<tr>${cols.map(c => `<td>${formatCellValue(r[c])}</td>`).join("")}</tr>`).join("") +
         `</tbody></table>`;
     }
 
@@ -682,11 +715,15 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
     document.getElementById("catTableWrap").innerHTML = buildGenericTable(DATA.categories);
     document.getElementById("certTableWrap").innerHTML = buildGenericTable(DATA.certifications);
+    document.getElementById("euCertTableWrap").innerHTML = buildGenericTable(DATA.certifications);
+    document.getElementById("freelanceTableWrap").innerHTML = buildGenericTable(DATA.freelance || []);
     document.getElementById("tzTableWrap").innerHTML = buildGenericTable(DATA.timezones);
 
     document.getElementById("skillsMd").innerHTML = DATA.md_html.skills;
     document.getElementById("profileMd").innerHTML = DATA.md_html.profile;
     document.getElementById("masterMd").innerHTML = DATA.md_html.master_list;
+    document.getElementById("freelanceMd").innerHTML = DATA.md_html.freelance || "";
+    document.getElementById("euCertsMd").innerHTML = DATA.md_html.eu_certs || "";
 
     renderStats();
     renderJobs();
